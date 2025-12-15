@@ -1,3 +1,11 @@
 #!/bin/bash
+check_file(){
+    if [ -f  "$1" ]; then
+        echo "file exists"
+    else 
+        echo "file does not exists "
+    fi 
+}
+read "file_name"
 
-# This is script13.sh
+check_file "$file_name"

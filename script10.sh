@@ -1,3 +1,7 @@
 #!/bin/bash
 
-# This is script10.sh
+hello(){
+    echo "Hello ,Linux"
+}
+
+hello 
